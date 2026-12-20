@@ -1,16 +1,32 @@
-## Hi there 👋
+👋 ¡Hola! Soy Addel
 
-<!--
-**AddelTV/AddelTV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer | JavaScript · React
 
-Here are some ideas to get you started:
+Soy Ingeniero en Automática y desarrollador de software orientado al desarrollo Frontend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me interesa crear experiencias web modernas, intuitivas y funcionales, combinando programación, diseño de interfaces y buenas prácticas de desarrollo.
+
+🚀 Tecnologías
+
+HTML5
+
+CSS3
+
+JavaScript
+
+React
+
+Git y GitHub
+
+🎯 Actualmente
+
+Mejorando mis habilidades en desarrollo Frontend.
+
+Construyendo proyectos prácticos para mi portafolio.
+
+Explorando nuevas tecnologías y herramientas de desarrollo.
+
+🌐 Conecta conmigo
+  https://www.linkedin.com/in/addel-tellez/
+ 
+Transformando ideas en experiencias digitales.
